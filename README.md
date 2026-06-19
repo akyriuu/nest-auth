@@ -238,7 +238,7 @@ The API will be available at `http://localhost:3000` (or the port set in `PORT`)
 
 ## 👨‍💻 Author
 
-**Marcus Vinícius Carneiro dos Santos**
+**Marcus Vinícius**
 FullStack Developer, focused on Back-End (Node.js, NestJS, Prisma)
 
 - GitHub: [@akyriuu](https://github.com/akyriuu)
@@ -486,13 +486,14 @@ A API ficará disponível em `http://localhost:3000` (ou na porta definida em `P
 - [ ] Rate limiting nas rotas de autenticação
 - [ ] Roles e permissões (RBAC)
 - [ ] Deploy automatizado (CI/CD)
+- [ ] Integração Front-End com Next.js
 
 ---
 
 ## 👨‍💻 Autor
 
-**Marcus Vinícius Carneiro dos Santos**
-Desenvolvedor FullStack, com foco em Back-End (Node.js, NestJS, Prisma)
+**Marcus Vinícius**
+Desenvolvedor FullStack, foco em Back-End (Node.js, NestJS, Prisma)
 
 - GitHub: [@akyriuu](https://github.com/akyriuu)
 - LinkedIn: [marcus-vinícius](https://www.linkedin.com/in/marcus-vinícius-4a9a713a0/)
